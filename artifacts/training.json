@@ -1,0 +1,135 @@
+{
+  "seed": 2026,
+  "train_runs": 45,
+  "val_runs": 10,
+  "train_seed_start": 1000,
+  "val_seed_start": 2000,
+  "train_samples": 70200,
+  "val_samples": 15600,
+  "epochs_per_stage": 10,
+  "seconds": 7.9,
+  "parameters": 29539,
+  "history": [
+    {
+      "phase": "calibration",
+      "epoch": 1,
+      "train": 0.13313499423258665,
+      "val": 0.27238985896110535
+    },
+    {
+      "phase": "calibration",
+      "epoch": 2,
+      "train": 0.10668837858061506,
+      "val": 0.28632667660713196
+    },
+    {
+      "phase": "calibration",
+      "epoch": 3,
+      "train": 0.1026646660162173,
+      "val": 0.28149932622909546
+    },
+    {
+      "phase": "calibration",
+      "epoch": 4,
+      "train": 0.10004549495769702,
+      "val": 0.2896566689014435
+    },
+    {
+      "phase": "calibration",
+      "epoch": 5,
+      "train": 0.0981967745216144,
+      "val": 0.28136521577835083
+    },
+    {
+      "phase": "calibration",
+      "epoch": 6,
+      "train": 0.0969744845698362,
+      "val": 0.27052780985832214
+    },
+    {
+      "phase": "calibration",
+      "epoch": 7,
+      "train": 0.095202772419507,
+      "val": 0.30030131340026855
+    },
+    {
+      "phase": "calibration",
+      "epoch": 8,
+      "train": 0.09506532341836185,
+      "val": 0.2560199499130249
+    },
+    {
+      "phase": "calibration",
+      "epoch": 9,
+      "train": 0.09189259475877143,
+      "val": 0.2962651550769806
+    },
+    {
+      "phase": "calibration",
+      "epoch": 10,
+      "train": 0.09264824665934272,
+      "val": 0.26702773571014404
+    },
+    {
+      "phase": "residual",
+      "epoch": 1,
+      "train": 0.039346867385837765,
+      "val": 0.041261959820985794
+    },
+    {
+      "phase": "residual",
+      "epoch": 2,
+      "train": 0.030629229946353836,
+      "val": 0.04075947776436806
+    },
+    {
+      "phase": "residual",
+      "epoch": 3,
+      "train": 0.02984033561457596,
+      "val": 0.045164480805397034
+    },
+    {
+      "phase": "residual",
+      "epoch": 4,
+      "train": 0.028626552325198455,
+      "val": 0.041717447340488434
+    },
+    {
+      "phase": "residual",
+      "epoch": 5,
+      "train": 0.02830656320217498,
+      "val": 0.04460402950644493
+    },
+    {
+      "phase": "residual",
+      "epoch": 6,
+      "train": 0.02840001624703747,
+      "val": 0.044900257140398026
+    },
+    {
+      "phase": "residual",
+      "epoch": 7,
+      "train": 0.02735118626784056,
+      "val": 0.03951059654355049
+    },
+    {
+      "phase": "residual",
+      "epoch": 8,
+      "train": 0.026530315011442557,
+      "val": 0.042042311280965805
+    },
+    {
+      "phase": "residual",
+      "epoch": 9,
+      "train": 0.02627777662414771,
+      "val": 0.047916412353515625
+    },
+    {
+      "phase": "residual",
+      "epoch": 10,
+      "train": 0.026013183390822505,
+      "val": 0.04102914035320282
+    }
+  ],
+  "source": "synthetic"
+}

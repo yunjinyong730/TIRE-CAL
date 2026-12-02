@@ -1,0 +1,7 @@
+{
+  "samples": 1120,
+  "max_abs_N": 0.0014700000001539593,
+  "rmse_N": 0.00043291815458682085,
+  "passed": true,
+  "target": "native C++ host; Arduino hardware not measured"
+}
