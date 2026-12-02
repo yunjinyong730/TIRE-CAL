@@ -181,8 +181,7 @@ Longitudinal Tire Force 그래프에서는 시뮬레이터에서 생성한 기�
 
 휠 회전 동역학은 다음과 같이 표현할 수 있다.
 
-$$
-J_w\dot{\omega}
+$$J_w\dot{\omega}$$
 =
 T_{drive}-T_{brake}-R_eF_x-T_{loss}
 $$
